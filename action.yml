@@ -1,0 +1,7 @@
+name: test action c
+description: test 1109 depth2 composite
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo MARKER_C_C1
