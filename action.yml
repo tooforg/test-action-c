@@ -1,7 +1,7 @@
 name: test action c
-description: test 1109 depth2 composite
+description: test 1201 c2 exit
 runs:
   using: composite
   steps:
     - shell: bash
-      run: echo MARKER_C_C1
+      run: exit 1
